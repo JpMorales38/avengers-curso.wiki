@@ -1,4 +1,4 @@
-### Instalaciones aa seguir 
+### Instalaciones a seguir 
 
 1. Clonar Repositorio
 2. Instalar dependencias 
